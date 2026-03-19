@@ -18,7 +18,7 @@ Data is fetched from the public API: [https://dummyjson.com/docs/users](https://
 1. **Clone the repository and install dependencies:**
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/rasim-izetovich/user-catalog.git
 cd user-catalog
 npm install
 ```
